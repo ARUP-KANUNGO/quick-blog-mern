@@ -1,4 +1,4 @@
-# 🚀 QuickBlog – AI-Enhanced Blogging Platform
+# 🚀 QuickBlog – AI-Enhanced Blogging Platform.  
 
 > A sleek, intelligent, and full-featured blogging system built with the MERN stack. QuickBlog empowers writers and admins with seamless tools, modern design, and AI-assisted content creation.
  
